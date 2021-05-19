@@ -1,1 +1,0 @@
-# Документация Internet of PC (IoPC)
